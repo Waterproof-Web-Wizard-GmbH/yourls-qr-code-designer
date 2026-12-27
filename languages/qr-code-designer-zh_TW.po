@@ -1,0 +1,415 @@
+# Traditional Chinese (zh_TW) translation for QR Code Designer.
+# Copyright (C) 2026 Waterproof Web Wizard GmbH
+# This file is distributed under the same license as the QR Code Designer package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: QR Code Designer 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Waterproof-Web-Wizard-GmbH/yourls-"
+"qr-code-designer/issues\n"
+"POT-Creation-Date: 2026-10-20 15:57+0200\n"
+"PO-Revision-Date: 2026-12-27 21:41+0800\n"
+"Last-Translator: ystartgo\n"
+"Language-Team: Traditional Chinese\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: includes/functions.php:25 includes/functions.php:281
+msgid "QR Code Designer"
+msgstr "QR 碼設計工具"
+
+#: includes/functions.php:43
+msgid "Design a QR code for this short URL"
+msgstr "為這個短網址設計 QR 碼"
+
+#: includes/functions.php:111
+msgid "Classic black"
+msgstr "經典黑色"
+
+#: includes/functions.php:116
+msgid "Rounded"
+msgstr "圓角"
+
+#: includes/functions.php:121 includes/functions.php:313
+#: includes/functions.php:330
+msgid "Dots"
+msgstr "圓點"
+
+#: includes/functions.php:126
+msgid "Spaced squares"
+msgstr "間距方塊"
+
+#: includes/functions.php:214
+msgid "Low contrast between dots and background. Many scanners will fail."
+msgstr "點與背景的對比度過低，許多掃描器可能無法辨識。"
+
+#: includes/functions.php:215
+msgid ""
+"Low contrast between corner markers and background. Many scanners will fail."
+msgstr "定位角標記與背景的對比度過低，許多掃描器可能無法辨識。"
+
+#: includes/functions.php:216
+msgid ""
+"Light code on a dark background (inverted) is not read by every scanner."
+msgstr "深色背景搭配淺色 QR 碼（反白）並非所有掃描器都能讀取。"
+
+#: includes/functions.php:217
+msgid ""
+"Transparent background: print it on a light surface only. JPG uses the "
+"background colour."
+msgstr "透明背景：請僅列印於淺色表面。匯出 JPG 時會使用背景色。"
+
+#: includes/functions.php:218
+msgid "The logo was made smaller so the code stays readable."
+msgstr "已自動縮小標誌以維持 QR 碼可掃描性。"
+
+#: includes/functions.php:219
+msgid "The logo stopped at the edge of the safe area."
+msgstr "標誌已抵達安全區域邊界。"
+
+#: includes/functions.php:220
+msgid "The logo does not fit. Make it smaller or reduce its margin."
+msgstr "標誌尺寸過大無法放入，請縮小標誌或減少周圍留白。"
+
+#: includes/functions.php:221
+msgid "The logo could not be loaded."
+msgstr "無法載入標誌圖片。"
+
+#: includes/functions.php:222
+msgid "Saved as default. The logo is too large to store and was left out."
+msgstr "已儲存為預設值。標誌檔案過大無法保存，已自動略過。"
+
+#: includes/functions.php:223
+msgid "No content yet: load a short URL first."
+msgstr "尚未有內容：請先載入一筆短網址。"
+
+#: includes/functions.php:224
+msgid "Saved as default"
+msgstr "已儲存為預設值"
+
+#: includes/functions.php:225
+msgid "Your browser does not allow saving settings."
+msgstr "您的瀏覽器不允許儲存設定。"
+
+#: includes/functions.php:226
+msgid "PNG copied to the clipboard"
+msgstr "已將 PNG 複製到剪貼簿"
+
+#: includes/functions.php:227
+msgid "Copying failed. Use the download instead."
+msgstr "複製失敗，請改用下載功能。"
+
+#: includes/functions.php:228
+msgid "Scan test running …"
+msgstr "正在執行掃描測試 …"
+
+#. translators: %s: content read from the QR code
+#: includes/functions.php:230
+#, php-format
+msgid "Scan test passed: %s"
+msgstr "掃描測試通過：%s"
+
+#: includes/functions.php:231
+msgid ""
+"Scan test failed: the built-in scanner cannot read this code. Increase "
+"contrast, reduce the dot gap or make the logo smaller."
+msgstr "掃描測試失敗：內建掃描器無法讀取此 QR 碼。請提高對比度、縮小點距或縮小標誌。"
+
+#: includes/functions.php:232
+msgid ""
+"The built-in scanner could not read this code. Download anyway and test it "
+"with two phones?"
+msgstr "內建掃描器無法讀取此 QR 碼。是否仍要下載並以兩支手機實測？"
+
+#. translators: 1: pixels, 2: dpi
+#: includes/functions.php:234
+#, php-format
+msgid "Needs %1$s px at %2$s dpi. Export size set. For print, SVG is best."
+msgstr "在 %2$s dpi 下需要 %1$s px，已自動設定匯出尺寸。列印建議優先使用 SVG。"
+
+#. translators: %s: module size in millimetres
+#: includes/functions.php:236
+#, php-format
+msgid "One module (dot) measures %s mm."
+msgstr "單一模組（點）大小為 %s mm。"
+
+#. translators: 1: module size in mm, 2: minimum code size in cm
+#: includes/functions.php:238
+#, php-format
+msgid ""
+"Modules of %1$s mm are too small to scan reliably. Print at least %2$s cm "
+"wide or use a shorter URL."
+msgstr "模組大小 %1$s mm 過小，可能無法穩定掃描。建議列印寬度至少 %2$s cm 或改用更短的網址。"
+
+#. translators: %s: minimum size in cm
+#: includes/functions.php:240
+#, php-format
+msgid "For this scan distance the code should be at least %s cm wide."
+msgstr "在此掃描距離下，QR 碼寬度應至少為 %s cm。"
+
+#. translators: 1: logo width in px, 2: needed width in px
+#: includes/functions.php:242
+#, php-format
+msgid ""
+"The logo has %1$s px but needs %2$s px for this print size. Use a larger "
+"file or an SVG."
+msgstr "標誌寬度僅 %1$s px，但此列印尺寸需要 %2$s px。請改用解析度更高的圖片或 SVG。"
+
+#. translators: %s: maximum export size in px
+#: includes/functions.php:244
+#, php-format
+msgid ""
+"PNG and JPG are limited to %s px. For this print size, download the SVG."
+msgstr "PNG 與 JPG 尺寸上限為 %s px。若需此列印尺寸，請下載 SVG。"
+
+#: includes/functions.php:245
+msgid "The content is too long for a QR code. Use a short URL."
+msgstr "內容過長無法產生 QR 碼，請改用短網址。"
+
+#: includes/functions.php:276
+msgid "square"
+msgstr "方形"
+
+#: includes/functions.php:277
+msgid "rounded"
+msgstr "圓角"
+
+#: includes/functions.php:278
+msgid "circle"
+msgstr "圓形"
+
+#: includes/functions.php:285
+msgid "Short URL keyword"
+msgstr "短網址關鍵字"
+
+#: includes/functions.php:287
+msgid "Load"
+msgstr "載入"
+
+#: includes/functions.php:288
+msgid "or click \"QR\" in the link list."
+msgstr "或在連結列表中點擊「QR」。"
+
+#: includes/functions.php:292
+msgid "No short URL found with this keyword."
+msgstr "找不到使用此關鍵字的短網址。"
+
+#: includes/functions.php:298
+msgid "QR code content"
+msgstr "QR 碼內容"
+
+#: includes/functions.php:304
+msgid "Preset"
+msgstr "預設樣式"
+
+#: includes/functions.php:305
+msgid "custom"
+msgstr "自訂"
+
+#: includes/functions.php:306
+msgid "Save as default"
+msgstr "儲存為預設"
+
+#: includes/functions.php:307
+msgid "Reset"
+msgstr "重設"
+
+#: includes/functions.php:311
+msgid "Colours"
+msgstr "色彩"
+
+#: includes/functions.php:314 includes/functions.php:319
+msgid "gradient to"
+msgstr "漸層至"
+
+#: includes/functions.php:315
+msgid "Second dot colour"
+msgstr "第二圓點色彩"
+
+#: includes/functions.php:318
+msgid "Corners"
+msgstr "定位角"
+
+#: includes/functions.php:320
+msgid "Second corner colour"
+msgstr "第二定位角色彩"
+
+#: includes/functions.php:323
+msgid "Background"
+msgstr "背景"
+
+#: includes/functions.php:324
+msgid "transparent"
+msgstr "透明"
+
+#: includes/functions.php:329
+msgid "Shape"
+msgstr "形狀"
+
+#: includes/functions.php:333
+msgid "extra rounded"
+msgstr "大圓角"
+
+#: includes/functions.php:334
+msgid "circles"
+msgstr "圓形"
+
+#: includes/functions.php:335
+msgid "classy"
+msgstr "典雅"
+
+#: includes/functions.php:336
+msgid "classy rounded"
+msgstr "典雅圓角"
+
+#: includes/functions.php:338
+msgid "Corner frame"
+msgstr "定位框"
+
+#: includes/functions.php:340 includes/functions.php:346
+msgid "slightly rounded"
+msgstr "微圓角"
+
+#: includes/functions.php:344
+msgid "Corner dot"
+msgstr "定位點"
+
+#: includes/functions.php:349
+msgid "Dot gap"
+msgstr "點距"
+
+#: includes/functions.php:353
+msgid "Logo (optional, never leaves your browser)"
+msgstr "標誌（選填，僅在瀏覽器本機處理，不會上傳）"
+
+#: includes/functions.php:355
+msgid "Choose logo"
+msgstr "選擇標誌"
+
+#: includes/functions.php:356
+msgid "Remove logo"
+msgstr "移除標誌"
+
+#: includes/functions.php:358
+msgid "Logo size"
+msgstr "標誌大小"
+
+#: includes/functions.php:359
+msgid "Free space around the logo"
+msgstr "標誌周圍留白"
+
+#: includes/functions.php:360 includes/functions.php:386
+msgid "none"
+msgstr "無"
+
+#: includes/functions.php:361
+msgid "1 module"
+msgstr "1 模組"
+
+#: includes/functions.php:362 includes/functions.php:387
+msgid "2 modules"
+msgstr "2 模組"
+
+#: includes/functions.php:363
+msgid "3 modules"
+msgstr "3 模組"
+
+#: includes/functions.php:365
+msgid "Hide dots behind the logo"
+msgstr "隱藏標誌下方的點"
+
+#: includes/functions.php:367
+msgid "Horizontal"
+msgstr "水平"
+
+#: includes/functions.php:368
+msgid "Vertical"
+msgstr "垂直"
+
+#: includes/functions.php:369
+msgid "Centre"
+msgstr "置中"
+
+#: includes/functions.php:371
+msgid ""
+"You can also drag the logo in the preview. It only moves within the safe "
+"area."
+msgstr "您也可以在預覽區直接拖曳標誌，移動範圍會自動限制在安全區域內。"
+
+#: includes/functions.php:375
+msgid "Print"
+msgstr "列印"
+
+#: includes/functions.php:376
+msgid "Printed width"
+msgstr "列印寬度"
+
+#: includes/functions.php:377
+msgid "Resolution"
+msgstr "解析度"
+
+#: includes/functions.php:378
+msgid "Scan distance (optional)"
+msgstr "掃描距離（選填）"
+
+#: includes/functions.php:383
+msgid "Output"
+msgstr "輸出"
+
+#: includes/functions.php:384
+msgid "Size"
+msgstr "尺寸"
+
+#: includes/functions.php:385
+msgid "Quiet zone"
+msgstr "靜區（邊界留白）"
+
+#: includes/functions.php:388
+msgid "4 modules (standard)"
+msgstr "4 模組（標準）"
+
+#: includes/functions.php:390
+msgid "Error correction"
+msgstr "容錯等級"
+
+#: includes/functions.php:391
+msgid "L (7 %)"
+msgstr "L（7 %）"
+
+#: includes/functions.php:392
+msgid "M (15 %)"
+msgstr "M（15 %）"
+
+#: includes/functions.php:393
+msgid "Q (25 %)"
+msgstr "Q（25 %）"
+
+#: includes/functions.php:394
+msgid "H (30 %, always used with a logo)"
+msgstr "H（30 %，使用標誌時強制套用）"
+
+#: includes/functions.php:399
+msgid "Download PNG"
+msgstr "下載 PNG"
+
+#: includes/functions.php:400
+msgid "Download SVG (print)"
+msgstr "下載 SVG（列印）"
+
+#: includes/functions.php:401
+msgid "Download JPG"
+msgstr "下載 JPG"
+
+#: includes/functions.php:402
+msgid "Copy PNG"
+msgstr "複製 PNG"
+
+#: includes/functions.php:408
+msgid "QR code preview"
+msgstr "QR 碼預覽"
+
+#: includes/functions.php:411
+msgid "The QR code is rendered in your browser. Please enable JavaScript."
+msgstr "QR 碼會在您的瀏覽器中渲染，請先啟用 JavaScript。"
